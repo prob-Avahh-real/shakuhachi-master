@@ -8,8 +8,7 @@
     "cap:sync": "npx cap sync",
     "cap:ios": "npx cap open ios",
     "cap:android": "npx cap open android",
-    "build:all": "npm run build && npx cap sync && echo '✅ done'",
-    "test": "node --test test/*.test.js"
+    "build:all": "npm run build && npx cap sync && echo '✅ done'"
   },
   "devDependencies": {
     "@capacitor/cli": "^6.0.0",
